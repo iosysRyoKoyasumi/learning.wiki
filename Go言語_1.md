@@ -1,7 +1,5 @@
-# GO言語
 ### 参考資料
 - [【たった1時間で学べる】Go言語のプログラミング初心者向けの超入門講座【文字書き起こし、ソースコードも完全無料！】](https://www.youtube.com/watch?v=kPXfMFJ0oIE)
-- [【Go基礎入門】Golang基礎入門 + 各種ライブラリ + 簡単なTodoWebアプリケーション開発(Go言語)](https://www.udemy.com/share/103XL43@KazbrVikxaKFvIadfSrXD1n5lofO11vmylKVF1m1vDf-19Iw1ym37Lkd7mgre382-w==/)
 - [A Tour of GO](https://go-tour-jp.appspot.com/welcome/1)
 ## YouTube視聴メモ
 ### 1. Go言語とは
